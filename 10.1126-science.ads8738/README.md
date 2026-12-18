@@ -12,6 +12,9 @@ The annotations of each particle were used to create the subtomogram averages - 
 | ATP synthase         | [atpase.star](star/atpase.star)					| [atpase.mrc](densities/atpase.mrc)				   	| N/A | 15.68 Å | tomo_0054 | For visualization purposes, only tomo_0054 was processed (Fig. 1 of the paper). |
 | HSP60         | [hsp60.star](star/hsp60.star)					| [hsp60.mrc](densities/hsp60.mrc)				   	| N/A | 15.68 Å | tomo_0054 | For visualization purposes, only tomo_0054 was processed (Fig. 1 of the paper). |
 
+**Current EMPIAR-11830 tomograms:** EMPIAR-11830 replaced tomograms 1–712 in February 2025. On these tomograms, the
+lists above fit the earlier versions. Versions mapped to the current tomograms are in [star_realigned](star_realigned).
+
 ----
 ## Visualization & manipulation in Python
 

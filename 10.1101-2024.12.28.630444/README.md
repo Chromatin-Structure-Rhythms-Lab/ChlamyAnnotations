@@ -16,6 +16,11 @@ The annotations of each particle were used to create the subtomogram averages - 
 | Ribosome 80S   | [ribosome80s.star](star/ribosome80s.star)	| [ribosome80s.mrc](densities/ribosome80s.mrc)	| [EMD-51847](https://www.ebi.ac.uk/emdb/EMD-51847) | 4.0 Å | tomo_0017 |
 
 
+**Current EMPIAR-11830 tomograms:** EMPIAR-11830 replaced tomograms 1–712 in February 2025. On these tomograms,
+atp.star, microtubule.star, ps2.star and rubisco.star fit the earlier versions. Versions mapped to the current
+tomograms are in [star_realigned](star_realigned). clathrin.star, nucleosome.star and ribosome80s.star fit the current
+tomograms.
+
 ----
 
 ## Opening the annotations in Python
